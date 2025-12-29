@@ -1,10 +1,10 @@
-# Charter for the [FIXME] Organization
+# Charter for the MongoDB Pipeline
 
-This is the organizational charter for the [FIXME] Organization (the "Organization"). By adding their name to the [Steering Committee.md file](./STEERING-COMMITTEE.md), Steering Committee members agree as follows.
+This is the organizational charter for the MongoDB Pipeline (the "Organization"). By adding their name to the [Steering Committee.md file](./STEERING-COMMITTEE.md), Steering Committee members agree as follows.
 
 ## 1. Mission
 
-[Set out mission of the Organization].
+The core mission of the MongoDB Pipeline is to significantly deepen MongoDB's open source commitment. This is achieved by creating an official, structured pathway for both internal and external developers and open source contributors to iterate on and promote their MongoDB-related projects. The framework is designed to provide recognition, secure sponsorship, and increase visibility for field-built tools and external contributions that might otherwise be overlooked.
 
 ## 2. Steering Committee
 
